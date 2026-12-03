@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "region": "US",
   "credits": "Data and images from TMDB. Streaming availability provided by JustWatch.",
   "rows": [
@@ -167,7 +167,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/70009-the-river-murders/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -180,7 +180,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-22765": {
       "key": "movie-22765",
@@ -246,7 +246,7 @@
       ],
       "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/movie/22765-the-shadow-riders/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -275,7 +275,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-340945": {
       "key": "movie-340945",
@@ -369,7 +369,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/movie/340945-uss-indianapolis-men-of-courage/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "roku",
@@ -414,7 +414,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-308531": {
       "key": "movie-308531",
@@ -474,7 +474,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/308531-teenage-mutant-ninja-turtles-out-of-the-shadows/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "pluto",
@@ -495,7 +495,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-325789": {
       "key": "movie-325789",
@@ -595,7 +595,8 @@
           "label": "Xumo Play",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://play.xumo.com/free-movies/the-infiltrator-broadcast-edit/XM0XLT0244GGN3",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -630,7 +631,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/325789-the-infiltrator/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "fandango",
@@ -707,7 +708,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-560192": {
       "key": "movie-560192",
@@ -803,7 +804,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/movie/560192-grand-isle/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "fandango",
@@ -856,7 +857,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-65708": {
       "key": "tv-65708",
@@ -962,7 +963,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/tv/65708-taboo/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "plex",
@@ -1023,7 +1024,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-30943": {
       "key": "movie-30943",
@@ -1079,7 +1080,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/30943-the-deep-end-of-the-ocean/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "roku",
@@ -1100,7 +1101,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-12584": {
       "key": "tv-12584",
@@ -1206,7 +1207,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/tv/12584-tin-man/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "pluto",
@@ -1267,7 +1268,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-24364": {
       "key": "movie-24364",
@@ -1368,7 +1369,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/24364-an-old-fashioned-thanksgiving/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -1413,7 +1414,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-28178": {
       "key": "movie-28178",
@@ -1459,7 +1460,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/28178-hachi-a-dog-s-tale/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "youtube",
@@ -1472,7 +1473,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-8738": {
       "key": "movie-8738",
@@ -1566,7 +1567,7 @@
       ],
       "other_free_services": 5,
       "watch_link": "https://www.themoviedb.org/movie/8738-the-final-countdown/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "fandango",
@@ -1611,7 +1612,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-31394": {
       "key": "movie-31394",
@@ -1743,7 +1744,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/movie/31394-king-of-the-lost-world/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -1812,7 +1813,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-15056": {
       "key": "movie-15056",
@@ -1850,7 +1851,7 @@
       "where": [],
       "other_free_services": 0,
       "watch_link": null,
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [],
       "available": false,
       "first_seen_free": null,
@@ -1956,7 +1957,7 @@
       ],
       "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/movie/18571-phantom-punch/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -2009,7 +2010,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-39259": {
       "key": "tv-39259",
@@ -2064,7 +2065,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/tv/39259-pan-am/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -2085,7 +2086,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-87502": {
       "key": "movie-87502",
@@ -2118,24 +2119,6 @@
       "crop": null,
       "where": [
         {
-          "service": "tubi",
-          "label": "Tubi",
-          "requires": null,
-          "main": true,
-          "kind": "ads"
-        },
-        {
-          "service": "pluto",
-          "label": "Pluto TV",
-          "requires": null,
-          "main": true,
-          "kind": "free",
-          "source": "watchmode",
-          "link": "https://pluto.tv/on-demand/movies/flight-2012-1-1",
-          "ios": "Deeplinks available for paid plans only.",
-          "android": "Deeplinks available for paid plans only."
-        },
-        {
           "service": "youtube",
           "label": "YouTube",
           "requires": null,
@@ -2155,7 +2138,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/87502-flight/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "youtube",
@@ -2164,19 +2147,11 @@
           "web": "https://www.youtube.com/watch?v=MaifIVox6bc",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
-        },
-        {
-          "service": "pluto",
-          "label": "Pluto TV",
-          "requires": null,
-          "web": "https://pluto.tv/on-demand/movies/flight-2012-1-1",
-          "ios": "Deeplinks available for paid plans only.",
-          "android": "Deeplinks available for paid plans only."
         }
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-79680": {
       "key": "tv-79680",
@@ -2283,7 +2258,7 @@
       ],
       "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/tv/79680-snowpiercer/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -2344,7 +2319,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-76495": {
       "key": "tv-76495",
@@ -2407,11 +2382,11 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/tv/76495-alistair-maclean-s-air-force-one-is-down/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-44918": {
       "key": "movie-44918",
@@ -2538,7 +2513,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/movie/44918-titanic-ii/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -2607,7 +2582,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-4176": {
       "key": "movie-4176",
@@ -2672,7 +2647,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/4176-murder-on-the-orient-express/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "hoopla",
@@ -2693,7 +2668,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-813": {
       "key": "movie-813",
@@ -2766,7 +2741,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/813-airplane/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "hoopla",
@@ -2795,7 +2770,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-90": {
       "key": "tv-90",
@@ -2872,7 +2847,7 @@
       ],
       "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/tv/90-mayday/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -2909,7 +2884,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-640": {
       "key": "movie-640",
@@ -2947,7 +2922,8 @@
           "label": "Tubi",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://tubitv.com/movies/506391",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -2994,7 +2970,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/640-catch-me-if-you-can/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "pluto",
@@ -3031,7 +3007,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-2609": {
       "key": "movie-2609",
@@ -3062,33 +3038,12 @@
       "display_title": null,
       "focus": null,
       "crop": null,
-      "where": [
-        {
-          "service": "pluto",
-          "label": "Pluto TV",
-          "requires": null,
-          "main": true,
-          "kind": "free",
-          "source": "watchmode",
-          "link": "https://pluto.tv/on-demand/movies/planes-trains-and-automobiles-1-1",
-          "ios": "Deeplinks available for paid plans only.",
-          "android": "Deeplinks available for paid plans only."
-        }
-      ],
+      "where": [],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/2609-planes-trains-and-automobiles/watch?locale=US",
-      "wm_checked": "2026-12-02",
-      "wm_sources": [
-        {
-          "service": "pluto",
-          "label": "Pluto TV",
-          "requires": null,
-          "web": "https://pluto.tv/on-demand/movies/planes-trains-and-automobiles-1-1",
-          "ios": "Deeplinks available for paid plans only.",
-          "android": "Deeplinks available for paid plans only."
-        }
-      ],
-      "available": true,
+      "wm_checked": "2026-12-03",
+      "wm_sources": [],
+      "available": false,
       "first_seen_free": "2026-11-12",
       "last_seen_free": "2026-12-02"
     },
@@ -3167,7 +3122,7 @@
       ],
       "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/movie/2163-breakdown/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "pluto",
@@ -3196,7 +3151,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-225574": {
       "key": "movie-225574",
@@ -3243,7 +3198,7 @@
       ],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/225574-non-stop/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "youtube",
@@ -3256,7 +3211,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-13722": {
       "key": "movie-13722",
@@ -3367,7 +3322,7 @@
       ],
       "other_free_services": 2,
       "watch_link": "https://www.themoviedb.org/movie/13722-mercenary-for-justice/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -3428,7 +3383,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-13",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-249021": {
       "key": "movie-249021",
@@ -3534,7 +3489,7 @@
       ],
       "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/movie/249021-android-cop/watch?locale=US",
-      "wm_checked": "2026-12-02",
+      "wm_checked": "2026-12-03",
       "wm_sources": [
         {
           "service": "tubi",
@@ -3587,7 +3542,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-19277": {
       "key": "movie-19277",
@@ -3741,7 +3696,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-31046": {
       "key": "movie-31046",
@@ -3778,20 +3733,12 @@
         "path": "/6hCKDoiqFNkRj0OTGVuRqoCcmTf.jpg",
         "x": 0
       },
-      "where": [
-        {
-          "service": "plex",
-          "label": "Plex",
-          "requires": null,
-          "main": true,
-          "kind": "ads"
-        }
-      ],
+      "where": [],
       "other_free_services": 0,
       "watch_link": "https://www.themoviedb.org/movie/31046-stone-cold/watch?locale=US",
       "wm_checked": "2026-12-02",
       "wm_sources": [],
-      "available": true,
+      "available": false,
       "first_seen_free": "2026-11-06",
       "last_seen_free": "2026-12-02"
     },
@@ -3861,7 +3808,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-44943": {
       "key": "movie-44943",
@@ -3902,7 +3849,8 @@
           "label": "Tubi",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://tubitv.com/movies/625274",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -3923,7 +3871,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-10663": {
       "key": "movie-10663",
@@ -3960,7 +3908,8 @@
           "label": "Tubi",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://tubitv.com/movies/639561",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -3981,7 +3930,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-9776": {
       "key": "movie-9776",
@@ -4019,7 +3968,8 @@
           "label": "Tubi",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://tubitv.com/movies/314535",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -4083,7 +4033,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-9894": {
       "key": "movie-9894",
@@ -4143,7 +4093,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-168530": {
       "key": "movie-168530",
@@ -4202,7 +4152,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-10081": {
       "key": "movie-10081",
@@ -4281,7 +4231,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-9602": {
       "key": "movie-9602",
@@ -4341,7 +4291,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-10074": {
       "key": "movie-10074",
@@ -4444,7 +4394,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-3049": {
       "key": "movie-3049",
@@ -4493,7 +4443,7 @@
       "wm_sources": [],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-9377": {
       "key": "movie-9377",
@@ -4578,7 +4528,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-8699": {
       "key": "movie-8699",
@@ -4662,7 +4612,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-11918": {
       "key": "movie-11918",
@@ -4812,7 +4762,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-14655": {
       "key": "movie-14655",
@@ -4890,13 +4840,14 @@
           "label": "Prime Video",
           "requires": "Free Amazon login",
           "main": false,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://watch.amazon.com/detail?gti=amzn1.dv.gti.7233cf9f-b97f-4dba-9c73-44d0008e06da",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
         }
       ],
-      "other_free_services": 2,
+      "other_free_services": 1,
       "watch_link": "https://www.themoviedb.org/movie/14655-soul-men/watch?locale=US",
       "wm_checked": "2026-12-02",
       "wm_sources": [
@@ -4943,7 +4894,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-240": {
       "key": "tv-240",
@@ -5022,7 +4973,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-11095": {
       "key": "tv-11095",
@@ -5100,7 +5051,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-2400": {
       "key": "tv-2400",
@@ -5194,7 +5145,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-74533": {
       "key": "tv-74533",
@@ -5326,7 +5277,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-13",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-44658": {
       "key": "tv-44658",
@@ -5411,7 +5362,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "tv-764": {
       "key": "tv-764",
@@ -5597,7 +5548,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-12",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-10375": {
       "key": "movie-10375",
@@ -5784,7 +5735,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-563": {
       "key": "movie-563",
@@ -5845,7 +5796,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-445993": {
       "key": "movie-445993",
@@ -5921,7 +5872,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-408490": {
       "key": "movie-408490",
@@ -6035,7 +5986,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-38828": {
       "key": "movie-38828",
@@ -6152,7 +6103,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-595985": {
       "key": "movie-595985",
@@ -6308,7 +6259,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-485296": {
       "key": "movie-485296",
@@ -6479,7 +6430,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-12561": {
       "key": "movie-12561",
@@ -6575,7 +6526,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-166822": {
       "key": "movie-166822",
@@ -6682,8 +6633,7 @@
           "label": "Xumo Play",
           "requires": null,
           "main": true,
-          "kind": "free",
-          "source": "watchmode",
+          "kind": "ads",
           "link": "https://play.xumo.com/free-movies/big-ass-spider/XM0BO4Y6LFQ12N",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -6696,7 +6646,7 @@
           "kind": "free"
         }
       ],
-      "other_free_services": 4,
+      "other_free_services": 3,
       "watch_link": "https://www.themoviedb.org/movie/166822-big-ass-spider/watch?locale=US",
       "wm_checked": "2026-12-02",
       "wm_sources": [
@@ -6767,7 +6717,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     },
     "movie-88751": {
       "key": "movie-88751",
@@ -6904,7 +6854,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-02"
+      "last_seen_free": "2026-12-03"
     }
   }
 }
