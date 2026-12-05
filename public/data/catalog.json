@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "region": "US",
   "credits": "Data and images from TMDB. Streaming availability provided by JustWatch.",
   "rows": [
@@ -180,7 +180,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-22765": {
       "key": "movie-22765",
@@ -275,7 +275,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-340945": {
       "key": "movie-340945",
@@ -414,7 +414,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-308531": {
       "key": "movie-308531",
@@ -495,7 +495,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-325789": {
       "key": "movie-325789",
@@ -707,7 +707,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-560192": {
       "key": "movie-560192",
@@ -856,7 +856,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-65708": {
       "key": "tv-65708",
@@ -1023,7 +1023,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-30943": {
       "key": "movie-30943",
@@ -1100,7 +1100,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-12584": {
       "key": "tv-12584",
@@ -1267,7 +1267,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-24364": {
       "key": "movie-24364",
@@ -1413,7 +1413,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-28178": {
       "key": "movie-28178",
@@ -1451,7 +1451,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=bOv928ing7I",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -1472,7 +1473,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-8738": {
       "key": "movie-8738",
@@ -1611,7 +1612,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-31394": {
       "key": "movie-31394",
@@ -1708,17 +1709,11 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=MYGBkNBf1RE",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
-        },
-        {
-          "service": "xumo",
-          "label": "Xumo Play",
-          "requires": null,
-          "main": true,
-          "kind": "ads"
         },
         {
           "service": "hoopla",
@@ -1812,7 +1807,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-15056": {
       "key": "movie-15056",
@@ -2009,7 +2004,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-39259": {
       "key": "tv-39259",
@@ -2085,7 +2080,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-87502": {
       "key": "movie-87502",
@@ -2150,7 +2145,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-79680": {
       "key": "tv-79680",
@@ -2318,7 +2313,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-76495": {
       "key": "tv-76495",
@@ -2385,7 +2380,7 @@
       "wm_sources": [],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-44918": {
       "key": "movie-44918",
@@ -2466,7 +2461,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=YM0JdtRC3gY",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -2581,7 +2577,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-4176": {
       "key": "movie-4176",
@@ -2660,7 +2656,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-813": {
       "key": "movie-813",
@@ -2708,7 +2704,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=A8kYJodhYrw",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -2762,7 +2759,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-90": {
       "key": "tv-90",
@@ -2876,7 +2873,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-640": {
       "key": "movie-640",
@@ -2992,7 +2989,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-2609": {
       "key": "movie-2609",
@@ -3082,7 +3079,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=5lB0pOmRl0s",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -3136,7 +3134,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-225574": {
       "key": "movie-225574",
@@ -3196,7 +3194,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-13722": {
       "key": "movie-13722",
@@ -3369,7 +3367,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-13",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-249021": {
       "key": "movie-249021",
@@ -3447,7 +3445,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=ApDs7IH1qBg",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -3528,7 +3527,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-19277": {
       "key": "movie-19277",
@@ -3682,7 +3681,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-31046": {
       "key": "movie-31046",
@@ -3794,7 +3793,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-44943": {
       "key": "movie-44943",
@@ -3857,7 +3856,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-10663": {
       "key": "movie-10663",
@@ -3916,7 +3915,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-9776": {
       "key": "movie-9776",
@@ -4019,7 +4018,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-9894": {
       "key": "movie-9894",
@@ -4079,7 +4078,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-168530": {
       "key": "movie-168530",
@@ -4138,7 +4137,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-10081": {
       "key": "movie-10081",
@@ -4217,7 +4216,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-9602": {
       "key": "movie-9602",
@@ -4277,7 +4276,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-10074": {
       "key": "movie-10074",
@@ -4292,7 +4291,7 @@
         "Comedy",
         "Action"
       ],
-      "rating": 6.5,
+      "rating": 6.4,
       "poster": "https://image.tmdb.org/t/p/w342/jRkt03dXCVKnbvcQm3ygU1cjg9Y.jpg",
       "poster_large": "https://image.tmdb.org/t/p/w500/jRkt03dXCVKnbvcQm3ygU1cjg9Y.jpg",
       "backdrop": "https://image.tmdb.org/t/p/w1280/R0p2aJVD7NTrCJFbDlTPKoVCCz.jpg",
@@ -4326,7 +4325,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=iNBFpgUGPzs",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -4380,7 +4380,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-3049": {
       "key": "movie-3049",
@@ -4429,7 +4429,7 @@
       "wm_sources": [],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-9377": {
       "key": "movie-9377",
@@ -4514,7 +4514,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-8699": {
       "key": "movie-8699",
@@ -4598,7 +4598,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-11918": {
       "key": "movie-11918",
@@ -4748,7 +4748,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-14655": {
       "key": "movie-14655",
@@ -4880,7 +4880,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-240": {
       "key": "tv-240",
@@ -4959,7 +4959,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-11095": {
       "key": "tv-11095",
@@ -5037,7 +5037,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-2400": {
       "key": "tv-2400",
@@ -5131,7 +5131,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-74533": {
       "key": "tv-74533",
@@ -5263,7 +5263,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-10-13",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-44658": {
       "key": "tv-44658",
@@ -5348,7 +5348,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "tv-764": {
       "key": "tv-764",
@@ -5534,7 +5534,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-12",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-10375": {
       "key": "movie-10375",
@@ -5721,7 +5721,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-563": {
       "key": "movie-563",
@@ -5783,7 +5783,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-445993": {
       "key": "movie-445993",
@@ -5859,7 +5859,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-408490": {
       "key": "movie-408490",
@@ -5973,7 +5973,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-38828": {
       "key": "movie-38828",
@@ -6090,7 +6090,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-595985": {
       "key": "movie-595985",
@@ -6239,7 +6239,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-485296": {
       "key": "movie-485296",
@@ -6409,7 +6409,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-12561": {
       "key": "movie-12561",
@@ -6468,7 +6468,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=9XHyEZ9fG5w",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -6505,7 +6506,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-166822": {
       "key": "movie-166822",
@@ -6602,7 +6603,8 @@
           "label": "YouTube",
           "requires": null,
           "main": true,
-          "kind": "ads",
+          "kind": "free",
+          "source": "watchmode",
           "link": "https://www.youtube.com/watch?v=f4J5cLRzEm0",
           "ios": "Deeplinks available for paid plans only.",
           "android": "Deeplinks available for paid plans only."
@@ -6696,7 +6698,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     },
     "movie-88751": {
       "key": "movie-88751",
@@ -6833,7 +6835,7 @@
       ],
       "available": true,
       "first_seen_free": "2026-11-06",
-      "last_seen_free": "2026-12-04"
+      "last_seen_free": "2026-12-05"
     }
   }
 }
